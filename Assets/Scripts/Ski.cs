@@ -41,6 +41,7 @@ public class Ski : MonoBehaviour
                 if (connectedBodyIndex == i)
                     connectedBodyIndex++;
                 springs[springIndex].connectedBody = snowContacts[connectedBodyIndex].gameObject.GetComponent<Rigidbody>();
+                connectedBodyIndex++;
             }
         }
 
