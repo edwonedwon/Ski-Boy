@@ -197,7 +197,7 @@ PrefabInstance:
       objectReference: {fileID: 1123357915}
     - target: {fileID: 6489998999292787475, guid: be1cfe9aca7ad4dd2854e9e7c9baed5c, type: 3}
       propertyPath: m_Name
-      value: Snow Contact (3)
+      value: Snow Contact Front Right
       objectReference: {fileID: 0}
     - target: {fileID: 7438921414955176258, guid: be1cfe9aca7ad4dd2854e9e7c9baed5c, type: 3}
       propertyPath: m_ConnectedBody
@@ -853,7 +853,7 @@ MonoBehaviour:
     useConnectedMassScale: 0
     connectedMassScale: 1
     rbGravity: 1
-    rbMass: 0.1
+    rbMass: 0.01
     rbDrag: 0
     rbAngularDrag: 0.05
     interpolation: 0
@@ -863,7 +863,7 @@ MonoBehaviour:
     cjPosSpring: 500
     cjPosSpringDamp: 5
     cjRotDriveMode: 1
-    cjRotSpring: 100
+    cjRotSpring: 30
     cjRotSpringDamp: 0
     cjPosSpringMaxForce: 100000
     cjRotSpringMaxForce: 100000
@@ -1136,6 +1136,10 @@ MonoBehaviour:
   - {fileID: 1082639601}
   - {fileID: 1123357922}
   - {fileID: 1124221899}
+  snowContactFrontLeft: {fileID: 1123357924}
+  snowContactFrontRight: {fileID: 1124221901}
+  snowContactBackLeft: {fileID: 1906759267}
+  snowContactBackRight: {fileID: 2081236996}
   snowContactsRB:
   - {fileID: 1906759261}
   - {fileID: 1082639597}
@@ -1234,7 +1238,7 @@ PrefabInstance:
       objectReference: {fileID: 1906759261}
     - target: {fileID: 6489998999292787475, guid: be1cfe9aca7ad4dd2854e9e7c9baed5c, type: 3}
       propertyPath: m_Name
-      value: Snow Contact (1)
+      value: Snow Contact Back Right
       objectReference: {fileID: 0}
     - target: {fileID: 7438921414955176258, guid: be1cfe9aca7ad4dd2854e9e7c9baed5c, type: 3}
       propertyPath: m_ConnectedBody
@@ -1491,7 +1495,7 @@ PrefabInstance:
       objectReference: {fileID: 191367822}
     - target: {fileID: 6489998999292787475, guid: be1cfe9aca7ad4dd2854e9e7c9baed5c, type: 3}
       propertyPath: m_Name
-      value: Snow Contact (2)
+      value: Snow Contact Front Left
       objectReference: {fileID: 0}
     - target: {fileID: 7438921414955176258, guid: be1cfe9aca7ad4dd2854e9e7c9baed5c, type: 3}
       propertyPath: m_ConnectedBody
@@ -1517,6 +1521,11 @@ SpringJoint:
   m_CorrespondingSourceObject: {fileID: 1695405610838037165, guid: be1cfe9aca7ad4dd2854e9e7c9baed5c, type: 3}
   m_PrefabInstance: {fileID: 1123357914}
   m_PrefabAsset: {fileID: 0}
+--- !u!135 &1123357924 stripped
+SphereCollider:
+  m_CorrespondingSourceObject: {fileID: 2142366089373223584, guid: be1cfe9aca7ad4dd2854e9e7c9baed5c, type: 3}
+  m_PrefabInstance: {fileID: 1123357914}
+  m_PrefabAsset: {fileID: 0}
 --- !u!4 &1124221899 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 846875064363901713, guid: be1cfe9aca7ad4dd2854e9e7c9baed5c, type: 3}
@@ -1525,6 +1534,11 @@ Transform:
 --- !u!145 &1124221900 stripped
 SpringJoint:
   m_CorrespondingSourceObject: {fileID: 1695405610838037165, guid: be1cfe9aca7ad4dd2854e9e7c9baed5c, type: 3}
+  m_PrefabInstance: {fileID: 191367821}
+  m_PrefabAsset: {fileID: 0}
+--- !u!135 &1124221901 stripped
+SphereCollider:
+  m_CorrespondingSourceObject: {fileID: 2142366089373223584, guid: be1cfe9aca7ad4dd2854e9e7c9baed5c, type: 3}
   m_PrefabInstance: {fileID: 191367821}
   m_PrefabAsset: {fileID: 0}
 --- !u!1 &1134181006
@@ -1974,9 +1988,19 @@ SpringJoint:
   m_CorrespondingSourceObject: {fileID: 1695405610838037165, guid: be1cfe9aca7ad4dd2854e9e7c9baed5c, type: 3}
   m_PrefabInstance: {fileID: 196763916964334153}
   m_PrefabAsset: {fileID: 0}
+--- !u!135 &1906759267 stripped
+SphereCollider:
+  m_CorrespondingSourceObject: {fileID: 2142366089373223584, guid: be1cfe9aca7ad4dd2854e9e7c9baed5c, type: 3}
+  m_PrefabInstance: {fileID: 196763916964334153}
+  m_PrefabAsset: {fileID: 0}
 --- !u!145 &2081236995 stripped
 SpringJoint:
   m_CorrespondingSourceObject: {fileID: 1695405610838037165, guid: be1cfe9aca7ad4dd2854e9e7c9baed5c, type: 3}
+  m_PrefabInstance: {fileID: 829753796}
+  m_PrefabAsset: {fileID: 0}
+--- !u!135 &2081236996 stripped
+SphereCollider:
+  m_CorrespondingSourceObject: {fileID: 2142366089373223584, guid: be1cfe9aca7ad4dd2854e9e7c9baed5c, type: 3}
   m_PrefabInstance: {fileID: 829753796}
   m_PrefabAsset: {fileID: 0}
 --- !u!1001 &196763916964334153
@@ -2033,7 +2057,7 @@ PrefabInstance:
       objectReference: {fileID: 815905553}
     - target: {fileID: 6489998999292787475, guid: be1cfe9aca7ad4dd2854e9e7c9baed5c, type: 3}
       propertyPath: m_Name
-      value: Snow Contact
+      value: Snow Contact Back Left
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -2051,8 +2075,8 @@ SceneRoots:
   - {fileID: 694665322}
   - {fileID: 706493053}
   - {fileID: 815905552}
-  - {fileID: 196763916964334153}
-  - {fileID: 829753796}
   - {fileID: 1123357914}
   - {fileID: 191367821}
+  - {fileID: 196763916964334153}
+  - {fileID: 829753796}
   - {fileID: 742663775}
