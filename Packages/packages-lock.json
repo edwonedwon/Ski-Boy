@@ -1,5 +1,21 @@
 {
   "dependencies": {
+    "com.edwon.physicsrigtools": {
+      "version": "file:/Users/edwon/Dev/Unity-Physics-Rig-Tools",
+      "depth": 0,
+      "source": "local",
+      "dependencies": {
+        "com.edwon.tools": "1.1.9"
+      }
+    },
+    "com.edwon.tools": {
+      "version": "file:/Users/edwon/Dev/Unity-Tools",
+      "depth": 0,
+      "source": "local",
+      "dependencies": {
+        "com.unity.ugui": "1.0.0"
+      }
+    },
     "com.unity.burst": {
       "version": "1.8.18",
       "depth": 2,

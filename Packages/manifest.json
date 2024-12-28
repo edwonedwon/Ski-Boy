@@ -1,5 +1,7 @@
 {
   "dependencies": {
+    "com.edwon.physicsrigtools": "file:/Users/edwon/Dev/Unity-Physics-Rig-Tools",
+    "com.edwon.tools": "file:/Users/edwon/Dev/Unity-Tools",
     "com.unity.collab-proxy": "2.6.0",
     "com.unity.ide.visualstudio": "2.0.22",
     "com.unity.inputsystem": "1.11.2",

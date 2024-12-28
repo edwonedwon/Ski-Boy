@@ -5,7 +5,7 @@ public class Ski2 : MonoBehaviour
 {
     public List<Transform> snowContacts;
     public List<Rigidbody> snowContactsRB;
-    public List<SpringJoint> snowContactsS;
+    public List<SpringJoint> snowContactsSJ;
     public float springSpring = 1f;
     public float springDamper = 0.2f;
     public float springMinDistance = 0.5f;
@@ -24,14 +24,14 @@ public class Ski2 : MonoBehaviour
         // get the springs
         foreach(Transform i in snowContacts)
         {
-            SpringJoint spring = i.gameObject.AddComponent<SpringJoint>();
-            snowContactsS.Add(spring);
+            SpringJoint spring = i.gameObject.GetComponent<SpringJoint>();
+            snowContactsSJ.Add(spring);
         }
     }
 
-    void FixedUpdate()
+    void Update()
     {
-        foreach(SpringJoint spring in snowContactsS)
+        foreach(SpringJoint spring in snowContactsSJ)
         {
             spring.spring = springSpring;
             spring.damper = springDamper;
